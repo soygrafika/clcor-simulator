@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "CLCOR Practice Simulator",
+  "short_name": "CLCOR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eff3f7",
+  "theme_color": "#112b45",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
